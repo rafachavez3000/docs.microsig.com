@@ -1,0 +1,16 @@
+site_name: Microsig ERP Documentation
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: indigo
+    accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.sections
+
+nav:
+  - Home: index.md
+
+plugins:
+  - search
